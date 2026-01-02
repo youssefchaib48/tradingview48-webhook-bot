@@ -1,0 +1,7 @@
+flask
+requests
+ta
+pandas
+scikit-learn
+ccxt
+tradingview_ta
